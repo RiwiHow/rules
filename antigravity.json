@@ -32,6 +32,9 @@
         "proactivebackend-pa.googleapis.com"
       ],
       "domain_keyword": ["alkalimakersuite-pa.clients6.google.com"]
+    },
+    {
+      "process_name": ["Antigravity.exe", "language_server.exe"]
     }
   ]
 }
